@@ -244,7 +244,6 @@ new ForceGraph3d(<domElement>, { configOptions })
 }
 ```
 
-
 [npm-img]: https://img.shields.io/npm/v/3d-force-graph
 [npm-url]: https://npmjs.org/package/3d-force-graph
 [build-size-img]: https://img.shields.io/bundlephobia/minzip/3d-force-graph
